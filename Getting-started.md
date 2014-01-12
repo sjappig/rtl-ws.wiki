@@ -3,7 +3,7 @@
 * libwebsockets (http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/)
 
 ## Building
-Run **make** in project root. 
+Run **make** in the project root. 
 
 ## Running
 The resulting binary is **rtl-ws-server** in **build**-directory. You may be have to _sudo_ it if you are planning to run it on the default port (80). 
