@@ -3,12 +3,12 @@
 * libwebsockets (http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/)
 
 ## Building
-Correct the **INSTALL_DATADIR** in **src/build.sh** and run it.
+Run **make** in project root. 
 
 ## Running
-The resulting binary is **rtl-ws-server**. You may be have to _sudo_ it if you are planning to run it on the default port (80). 
+The resulting binary is **rtl-ws-server** in **build**-directory. You may be have to _sudo_ it if you are planning to run it on the default port (80). 
 
-The software is tested with the server running on Raspbian GNU/Linux 7 "wheezy", and the client on Google Chrome (Windows 7 x64).
+The software is tested with the server running on Raspbian GNU/Linux 7 "wheezy", and the client on Google Chrome (Windows 7 x64 and Debian GNU/Linux 7 (wheezy)).
 
 ## When encountering problems, check that ... 
 * you are able to run rtl_test/rtl_fm/rtl_whatever in your server.
