@@ -1,6 +1,7 @@
 ## Prerequisites
-* rtl-sdr (https://github.com/steve-m/librtlsdr)
+* rtl-sdr (http://cgit.osmocom.org/rtl-sdr/)
 * libwebsockets (http://git.libwebsockets.org/cgi-bin/cgit/libwebsockets/)
+* fftw3 (http://www.fftw.org/)
 
 ## Building
 Run **make** in the project root. 
@@ -14,3 +15,4 @@ The software is tested with the server running on Raspbian GNU/Linux 7 "wheezy",
 * you are able to run rtl_test/rtl_fm/rtl_whatever in your server.
 * your browser actually supports the websockets.
 * you don't have firewalls (routers) blocking the connection.
+* you don't exhaust your cpu (e.g. with top)
