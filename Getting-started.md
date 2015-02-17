@@ -16,3 +16,4 @@ The software is tested with the server running on Raspbian GNU/Linux 7 "wheezy",
 * your browser actually supports the websockets.
 * you don't have firewalls (routers) blocking the connection.
 * you don't exhaust your cpu (e.g. with _top_).
+* you should use powered usb hub with RasPi.. otherwise your system will probably hang randomly (learned this the hard way)
