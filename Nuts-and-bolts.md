@@ -22,6 +22,6 @@
 * frequency, bandwidth and spectrum gain are sent with spectrum data
  * variables are passed as strings
  * one fft point = one byte (unsigned integer)
-* one audio frame is 16008 bytes
+* one audio frame is ~16 kB
  * one audio sample = four bytes (single-precision float)
 * audio is played using scriptprocessor
